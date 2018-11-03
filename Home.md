@@ -1,3 +1,5 @@
+![alt text](https://i.imgur.com/S1QkH9d.png "kyperbox layout")
+
 ## Brief Summary
 
 Basically kyperbox just holds `GameStates` that are created through tmx(tiled maps) files, then you use logic in your code to switch/push/pop gamestates until your game is no longer running.
