@@ -2,7 +2,8 @@
 
 ## Brief Summary
 
-Kyperbox just holds `GameStates` that are created through tmx(tiled maps) files, then you use logic in your code to switch/push/pop gamestates until your game is no longer running.
+Kyperbox just holds `GameStates` that are created through tmx(tiled maps) files.
+In itself it is not very useful, but with logic in your code you can switch/pop/push Game States to control the flow of your game until it is no longer running.
 
 ### GameStates
 
