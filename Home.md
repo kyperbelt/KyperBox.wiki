@@ -2,7 +2,7 @@
 
 ## Brief Summary
 
-Basically kyperbox just holds `GameStates` that are created through tmx(tiled maps) files, then you use logic in your code to switch/push/pop gamestates until your game is no longer running.
+Kyperbox just holds `GameStates` that are created through tmx(tiled maps) files, then you use logic in your code to switch/push/pop gamestates until your game is no longer running.
 
 ### GameStates
 
@@ -19,7 +19,7 @@ Each `GameState` has four Layers `UiLayer,ForeGround,Playground, and Background`
 `GameLayers` consist of `LayerSystems` that perform logic on the layer itself or its' `GameObjects`. They get notified when objects are added or removed in the layer. Each Gamelayer consists of its own coordinate system and has a `LayerCamera` available to it.
 
 ### GameObjects 
-`GameObjects` are just that. Objects that can be added to layers to be displayed. They contain `Object Controllers` which are basically fat Components that can hold data and logic that interacts with the object itself or `LayerSystems` attached to this layer. 
+`GameObjects` are just that. Objects that can be added to layers to be displayed. They contain `Object Controllers` which are fat Components that can hold data and logic that interacts with the object itself or `LayerSystems` attached to this layer. 
 
 ### Input
 Each `input` is a String identifier that corresponds to a float value. If the value is non-zero then this input is considered pressed. Each `input` can have an unlimited amount of `InputMappings`. 
